@@ -1,0 +1,13 @@
+# Unreal generated / build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Builds/
+Build/Windows/
+Build/Android_ASTC/
+*.sln
+.vs/
+.vscode/
+__pycache__/
+*.pyc
